@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <!-- css stylesheet -->
+   <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | pricing-component-with-toggle-master</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; grid-area: attribute; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+    <img src="./images/bg-top.svg" alt="" class="bg-top">
+    <img src="./images/bg-bottom.svg" alt="" class="bg-bottom">
+  <div class="container">
+
+    <div class="lg-text">
+      <p>Our Pricing</p>
+    </div>
+    
+    <div class="toggle-btn">
+        <p class="md-text">Annually</p>
+        <span></span>
+        <p class="md-text">Monthly</p>
+    </div>
+    
+    <div class="cards">
+      <div class="monthly card-component">
+        <!-- first card contents -->
+        <div class="card">
+          <p class="md-text">Basic</p>
+          <p class="big-text">&dollar;19.99</p>
+          <ul>
+            <li class="sm-text">500 GB Storage</li>
+            <li class="sm-text">2 Users Allowed</li>
+            <li class="sm-text">Send up to 3 GB</li>
+          </ul>
+          <button class="sm-text" >Learn More</button>
+        </div>
+
+        <!-- second card contents -->
+        <div class="card">
+          <p class="md-text">Professional</p>
+          <p class="big-text">&dollar;24.99</p>
+          <ul>
+            <li class="sm-text">1 TB Storage</li>
+            <li class="sm-text">5 Users Allowed</li>
+            <li class="sm-text">Send up to 10 GB</li>
+          </ul>
+          <button class="sm-text">Learn More</button>
+        </div>
+
+        <!-- third card contents -->
+        <div class="card">
+          <p class="md-text">Master</p>
+          <p class="big-text">&dollar;39.99</p>
+          <ul>
+            <li class="sm-text">2 TB Storage</li>
+            <li class="sm-text">10 Users Allowed</li>
+            <li class="sm-text">Send up to 20 GB</li>
+          </ul>
+          <button class="sm-text">Learn More</button>
+        </div>
+
+      </div>
+
+      <div class="active yearly card-component">
+        <!-- first card contents -->
+        <div class="card">
+          <p class="md-text">Basic</p>
+          <p class="big-text">&dollar;199.99</p>
+          <ul>
+            <li class="sm-text">500 GB Storage</li>
+            <li class="sm-text">2 Users Allowed</li>
+            <li class="sm-text">Send up to 3 GB</li>
+          </ul>
+          <button class="sm-text">Learn More</button>
+        </div>
+
+         <!-- second card contents -->
+        <div class="card">
+          <p class="md-text">Professional</p>
+          <p class="big-text">&dollar;249.99</p>
+          <ul>
+            <li class="sm-text">1 TB Storage</li>
+            <li class="sm-text">5 Users Allowed</li>
+            <li class="sm-text">Send up to 10 GB</li>
+          </ul>
+          <button class="sm-text">Learn More</button>
+        </div>
+
+        <!-- third card contents -->
+        <div class="card">
+          <p class="md-text">Master</p>
+          <p class="big-text">&dollar;399.99</p>
+          <ul>
+            <li class="sm-text">2 TB Storage</li>
+            <li class="sm-text">10 Users Allowed</li>
+            <li class="sm-text">Send up to 20 GB</li>
+          </ul>
+          <button class="sm-text">Learn More</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">optimist</a>.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
